@@ -43,5 +43,5 @@ Retail transactional dataset containing orders across the US with attributes inc
 
 ## 📸 Dashboard Preview
 
-![Sales Overview](.png)
-![Segment & Trends](.png)
+![Sales Overview](Analysis i.png.)
+![Segment & Trends](Analysis ii.png)
